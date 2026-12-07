@@ -4,7 +4,7 @@ Tên nhóm: cá nhân (nhóm 1 người) · Lớp: L3A · Repo: K5-L3A-Track3-Da
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Lê Nguyễn Hoàng Sơn (trưởng nhóm) | 2A202603686 | làm toàn bộ (cá nhân) | [có / chưa] |
+| 1 | Lê Nguyễn Hoàng Sơn (trưởng nhóm) | 2A202603686 | làm toàn bộ (cá nhân) | có |
 
 # Cá nhân
 
